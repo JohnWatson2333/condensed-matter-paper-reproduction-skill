@@ -9,6 +9,8 @@ description: Use when reproducing, re-deriving, or numerically validating conden
 
 Use this skill to run a condensed matter paper reproduction as a controlled workflow. The goal is to keep a clear chain from source material to current-step physics contract to validation, while preventing premature coding and hidden assumptions.
 
+Before any coding, the workflow must produce a reader-facing Markdown physics plan that captures the physical principle, calculation procedure, and key ingredients for the current reproduction target.
+
 ## Hard Gates
 
 - Before step work begins, record one `authoritative notation source`.
@@ -22,6 +24,7 @@ Use this skill to run a condensed matter paper reproduction as a controlled work
 - Do not advance beyond a `formalism-only` step before the user has reviewed that step's `derivation.md`.
 - Do not let user-facing artifacts drift away from the authoritative notation source unless the user explicitly overrides it.
 - Do not change step scope after `plan.md` approval without revising and re-approving `plan.md`.
+- Before any code is written, `notes/physics-plan.md` must explicitly record the physical principle, calculation procedure, and key ingredients for the current target.
 - Before any paper analysis, verify the paper files, PDF-reading method, and required Python packages.
 - If any required tool or dependency is missing, stop and ask the user before installing anything.
 - Do not write solver or plotting code when the current step is `formalism-only`.
@@ -45,7 +48,7 @@ Use this skill to run a condensed matter paper reproduction as a controlled work
 2. Run the dependency preflight using `references/tool-dependency-checklist.md`.
 3. If any required tool or dependency is missing, stop and ask the user before installing anything.
 4. Assess local feasibility using `references/feasibility-assessment-template.md`.
-5. Record the authoritative notation source in `notes/physics-plan.md`.
+5. Record the authoritative notation source, physical principle, calculation procedure, and key ingredients in `notes/physics-plan.md`.
 6. Create `notes/reproduction-step-plan.md`.
 7. Select the current step only.
 8. Create `notes/steps/step-XX/plan.md` using `references/step-plan-template.md`.

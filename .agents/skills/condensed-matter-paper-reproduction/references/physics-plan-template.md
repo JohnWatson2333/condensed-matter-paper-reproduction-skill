@@ -43,6 +43,12 @@ If this artifact contains mathematics, write every symbol, inline expression, an
 - Hamiltonian or action:
 - Observables:
 
+## Calculation Procedure And Key Ingredients
+
+- Physical principle used for the current target:
+- Calculation procedure:
+- Key ingredients:
+
 ## Assumptions And Approximations
 
 - Analytical assumptions:
